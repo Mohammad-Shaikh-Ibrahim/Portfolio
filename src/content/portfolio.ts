@@ -97,6 +97,17 @@ export const projects = [
     stack: ['Python', 'Flask', 'Computer vision', 'Sensors'],
   },
   {
+    id: 'sakinah',
+    title: 'SAKINAH',
+    kind: 'Public code',
+    area: 'Clinic workflow demo',
+    summary: 'A bilingual clinic workspace for scheduling appointments and managing fictional patient records.',
+    details: 'Built a responsive React frontend with Arabic right-to-left layouts, English navigation, and role-based demo workflows.',
+    stack: ['React', 'JavaScript', 'Material UI'],
+    code: 'https://github.com/Mohammad-Shaikh-Ibrahim/SAKINAH',
+    demo: 'https://mohammad-shaikh-ibrahim.github.io/SAKINAH/',
+  },
+  {
     id: 'patients-management',
     title: 'Patients Management System',
     kind: 'Public code',

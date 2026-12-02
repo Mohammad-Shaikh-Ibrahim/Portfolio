@@ -35,12 +35,12 @@ STYLES = {
     "role": style("role", 13, 17, color=ACCENT, bold=True, spaceAfter=8),
     "contact": style("contact", 9, 13, spaceAfter=3),
     "section": style("section", 10.5, 15, color=ACCENT, bold=True,
-                     spaceBefore=15, spaceAfter=6, keepWithNext=True),
+                     spaceBefore=8, spaceAfter=6, keepWithNext=True),
     "entry": style("entry", 10.5, 14, bold=True, color=INK, spaceAfter=1),
-    "date": style("date", 9, 12, spaceAfter=4),
-    "body": style("body", 10.5, 15, spaceAfter=4),
+    "date": style("date", 9, 12, spaceAfter=2),
+    "body": style("body", 10.5, 15, spaceAfter=2),
     "bullet": style("bullet", 10.5, 14.25, leftIndent=10, bulletIndent=0,
-                    spaceAfter=4),
+                    spaceAfter=2),
 }
 
 def paragraph(text, kind="body"):
@@ -54,7 +54,7 @@ def role(title, dates, *points):
         paragraph(title, "entry"),
         paragraph(dates, "date"),
         *(bullet(point) for point in points),
-        Spacer(1, 5),
+        Spacer(1, 3),
     ])
 
 def main():
@@ -63,7 +63,7 @@ def main():
     portfolio = "mohammad-shaikh-ibrahim.github.io/Portfolio/"
     doc = SimpleDocTemplate(
         str(OUTPUT), pagesize=A4, leftMargin=45, rightMargin=45,
-        topMargin=44, bottomMargin=40,
+        topMargin=38, bottomMargin=34,
         title="Mohammad Shaikh Ibrahim | Software Engineer",
         author="Mohammad Shaikh Ibrahim",
         subject="Public resume: web, mobile, and backend engineering",
@@ -93,6 +93,9 @@ def main():
         paragraph("<b>Data &amp; forms:</b> TanStack Query, React Hook Form"),
         paragraph("<b>Mobile:</b> React Native &nbsp; | &nbsp; <b>Backend:</b> Python, FastAPI, PostgreSQL"),
         paragraph("<b>Tools:</b> Git, GitHub, Figma-to-UI, monday.com"),
+
+        paragraph("SELECTED PROJECT", "section"),
+        paragraph('<b>SAKINAH | Clinic workflow demo.</b> Built a responsive Arabic/English React frontend for appointment scheduling and patient management, with RTL layouts and fictional data. <link href="https://mohammad-shaikh-ibrahim.github.io/SAKINAH/" color="#1645a2"><u>Live demo</u></link>'),
 
         paragraph("EDUCATION", "section"),
         paragraph("Computer Systems Engineering | Arab American University - Palestine", "entry"),
