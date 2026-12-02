@@ -1,0 +1,17 @@
+:root {
+  color-scheme: dark;
+  --canvas: #090b0f;
+  --inset: #0e1117;
+  --panel: #141922;
+  --ink: #f1f4fa;
+  --muted: #a9b4c5;
+  --faint: #8491a6;
+  --rule: #303a49;
+  --accent: #91b6ff;
+  --accent-strong: #b2cdff;
+  --accent-ink: #071123;
+  --accent-wash: #1a2a47;
+  --focus: #a9c7ff;
+  --mono: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  --width: 1160px;
+}
