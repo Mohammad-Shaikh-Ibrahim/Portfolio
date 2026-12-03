@@ -74,7 +74,7 @@ export const projects = [
   },
   {
     id: 'task-manager',
-    title: 'Khutwa Board',
+    title: 'Khutwa',
     kind: 'Public code',
     area: 'Interactive web app',
     summary: 'A local-first task board for organizing work into stages, checking off steps, and tracking deadlines.',
