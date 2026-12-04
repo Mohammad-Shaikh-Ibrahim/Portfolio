@@ -106,7 +106,7 @@ def main():
         paragraph("SELECTED PROJECTS", "section"),
         paragraph('<b>Sakinah | Clinic workflow demo.</b> Built a bilingual React demo for scheduling and patient records with RTL layouts and fictional data. <link href="https://mohammad-shaikh-ibrahim.github.io/SAKINAH/" color="#171717"><u>Live demo</u></link>'),
 
-        paragraph('<b>Khutwa.</b> Local-first React and TypeScript board with drag-and-drop, checklists and light/dark themes. <link href="https://mohammad-shaikh-ibrahim.github.io/KhutwaBoard/" color="#171717"><u>Live demo</u></link>'),
+        paragraph('<b>Khutwa.</b> Local-first React and TypeScript board with drag-and-drop, checklists and light/dark themes. <link href="https://mohammad-shaikh-ibrahim.github.io/Khutwa/" color="#171717"><u>Live demo</u></link>'),
         paragraph("EDUCATION", "section"),
         dated_entry("Computer Systems Engineering | Arab American University - Palestine", "Nov 2020 - Mar 2025"),
         paragraph("<b>Capstone:</b> Prototyped an infant-monitoring system that combined camera, audio, and temperature inputs with a Flask backend and caregiver notifications."),

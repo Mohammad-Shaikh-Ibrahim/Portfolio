@@ -80,8 +80,8 @@ export const projects = [
     summary: 'A local-first task board for organizing work into stages, checking off steps, and tracking deadlines.',
     details: 'Reorder cards with touch, mouse or keyboard, track checklist progress, and switch between light and dark themes.',
     stack: ['React', 'TypeScript', 'Local Storage'],
-    code: 'https://github.com/Mohammad-Shaikh-Ibrahim/KhutwaBoard',
-    demo: 'https://mohammad-shaikh-ibrahim.github.io/KhutwaBoard/',
+    code: 'https://github.com/Mohammad-Shaikh-Ibrahim/Khutwa',
+    demo: 'https://mohammad-shaikh-ibrahim.github.io/Khutwa/',
   },
   {
     id: 'smart-crib',
