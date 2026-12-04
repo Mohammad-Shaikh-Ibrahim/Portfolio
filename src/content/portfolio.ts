@@ -63,7 +63,7 @@ export type Project = {
 export const projects = [
   {
     id: 'sakinah',
-    title: 'SAKINAH',
+    title: 'Sakinah',
     kind: 'Public code',
     area: 'Clinic workflow demo',
     summary: 'A bilingual clinic workspace for scheduling appointments and managing fictional patient records.',

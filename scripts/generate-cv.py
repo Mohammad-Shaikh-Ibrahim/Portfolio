@@ -104,7 +104,7 @@ def main():
         paragraph("<b>Tools:</b> Git, GitHub, Figma-to-UI, monday.com"),
 
         paragraph("SELECTED PROJECTS", "section"),
-        paragraph('<b>SAKINAH | Clinic workflow demo.</b> Built a bilingual React demo for scheduling and patient records with RTL layouts and fictional data. <link href="https://mohammad-shaikh-ibrahim.github.io/SAKINAH/" color="#171717"><u>Live demo</u></link>'),
+        paragraph('<b>Sakinah | Clinic workflow demo.</b> Built a bilingual React demo for scheduling and patient records with RTL layouts and fictional data. <link href="https://mohammad-shaikh-ibrahim.github.io/SAKINAH/" color="#171717"><u>Live demo</u></link>'),
 
         paragraph('<b>Khutwa.</b> Local-first React and TypeScript board with drag-and-drop, checklists and light/dark themes. <link href="https://mohammad-shaikh-ibrahim.github.io/KhutwaBoard/" color="#171717"><u>Live demo</u></link>'),
         paragraph("EDUCATION", "section"),
