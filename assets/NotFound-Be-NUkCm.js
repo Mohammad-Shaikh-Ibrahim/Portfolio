@@ -1,1 +1,0 @@
-import{f as e,i as t,n,t as r}from"./index-DN_UmNLs.js";var i=e();function a(){return(0,i.jsxs)(i.Fragment,{children:[(0,i.jsx)(n,{title:`Page not found`,description:`This portfolio page could not be found.`}),(0,i.jsx)(r,{label:`404`,title:`Page not found.`,children:`Let’s get you back to the portfolio.`}),(0,i.jsx)(t,{to:`/`,children:`Back to home`})]})}export{a as default};
