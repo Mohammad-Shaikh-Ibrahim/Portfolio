@@ -84,6 +84,17 @@ export const projects = [
     demo: 'https://mohammad-shaikh-ibrahim.github.io/Khutwa/',
   },
   {
+    id: 'lamma',
+    title: 'Lamma',
+    kind: 'Public code',
+    area: 'Community journal',
+    summary: 'A responsive community feed for writing posts, sharing photos, and running polls. Posts and drafts stay on this device.',
+    details: 'Try it: add a photo and alt text, refresh the page, then reopen the photo composer to find your draft.',
+    stack: ['React', 'TypeScript', 'Local Storage'],
+    code: 'https://github.com/Mohammad-Shaikh-Ibrahim/Lamma',
+    demo: 'https://mohammad-shaikh-ibrahim.github.io/Lamma/',
+  },
+  {
     id: 'smart-crib',
     title: 'Smart Crib',
     kind: 'Capstone',
